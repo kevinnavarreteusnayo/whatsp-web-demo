@@ -1,0 +1,38 @@
+{
+  "name": "bot-whatsapp-propio",
+  "type": "module",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "description": "Bot de WhatsApp con IA para ventas. Convierte lenguaje natural a pedidos en SQLite.",
+  "keywords": [
+    "whatsapp",
+    "chatbot",
+    "ia",
+    "llm",
+    "openai",
+    "procesamiento-lenguaje-natural",
+    "nlp",
+    "agente-ia",
+    "ecommerce",
+    "automatizacion-ventas",
+    "ia-conversacional",
+    "gpt",
+    "gestion-pedidos"
+  ],
+  "scripts": {
+    "start": "nodemon src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.6.0",
+    "better-sqlite3": "^12.4.1",
+    "dotenv": "^16.4.7",
+    "node-cron": "^4.2.1",
+    "openai": "^4.77.0",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
